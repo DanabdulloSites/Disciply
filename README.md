@@ -1,12 +1,20 @@
 # DISCIPLY — Android app planner
 
-Phase 2 Android project source. The current implementation includes schedule evaluation, Room persistence models, app-enforcement services, exact-alarm scheduling, boot/time-change reconciliation, a minimal permission-status screen, and unit tests.
+Phase 2 Android source code. This is a work in progress: it currently contains the schedule evaluator, Room data models/DAO, app-enforcement service, exact-alarm scheduler, boot/time-change receiver, minimal permission-status screen, and unit tests.
 
-> Work in progress: the full Home, Freezer, Planner, Focus, Insights and Settings screens are not yet implemented. The project has not yet been compiled or tested; expect to resolve build issues before release.
+The full Home, Freezer, Planner, Focus, Insights and Settings screens are not yet implemented. The project has not yet been compiled or tested, so build issues may remain.
 
 ## Build
 
-Open the `ap-planner/` directory in Android Studio, or run `gradle testDebugUnitTest assembleDebug` with Gradle 8.9 and JDK 17.
+Open the `ap-planner/` directory in Android Studio, or run from that directory:
+
+```bash
+gradle testDebugUnitTest assembleDebug
+```
+
+Requirements: JDK 17 and Gradle 8.9.
+
+GitHub Actions is configured to run the same build and unit tests on pushes and pull requests.
 
 ## Current limitations
 
